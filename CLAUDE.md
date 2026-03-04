@@ -27,3 +27,22 @@ Single-file Streamlit app (`app.py`) that displays a Brazilian stock market dash
 - `START` / `END` — date range for data fetching (hardcoded 2025-01-01 to today)
 
 To add a new stock, update `TICKERS` and `COLORS`. All three charts and the summary table iterate over `data.items()` dynamically.
+
+## GitHub Repository
+
+Repository: https://github.com/pythonimpressionador/ProjetoClaudeCode
+
+The project uses git with the remote `origin` pointing to GitHub. **After every change to project files, commit and push automatically:**
+
+```bash
+# Stage changed files
+git add -A
+
+# Commit with a descriptive message
+git commit -m "describe what changed"
+
+# Push to GitHub
+git push origin master
+```
+
+This keeps the GitHub repository always up to date. Never skip this step after modifying `app.py`, `requirements.txt`, or any other project file.
